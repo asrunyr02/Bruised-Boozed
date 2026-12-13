@@ -3,12 +3,12 @@
     { "id": "forrettir", "name": "Warm up" },
     { "id": "adalrettir", "name": "First jam" },
     { "id": "eftirrettir", "name": "Cool down" },
-    { "id": "Sterkir rettir", "name": "Penalty box" },
+    { "id": "sterkir rettir", "name": "Penalty box" },
     { "id": "medlaeti", "name": "Extra gear" },
-    { "id": "Drykkir", "name": "Hydration" },
-    { "id": "Afengir drykkir", "name": "After party" },
-    { "id": "Kokteilar", "name": "Bout night" },
-    { "id": "Skot", "name": "Quick jam" }
+    { "id": "drykkir", "name": "Hydration" },
+    { "id": "afengir drykkir", "name": "After party" },
+    { "id": "kokteilar", "name": "Bout night" },
+    { "id": "skot", "name": "Quick jam" }
   ],
   "menuItems": [
     {
@@ -26,7 +26,7 @@
       "description": "Stökkir kjúklingavængir í heimagerði gochujang-og hunangssósu með sesamfræjum, vorlauk og gráostadýfu",
       "price": 3290,
       "category": "forrettir",
-      "vegetarian": true,
+      "vegetarian": false,
       "allergens": ["glúten", "mjólk", "egg"]
     },
     {
@@ -41,7 +41,7 @@
     {
       "id": 4,
       "name": "Track cut",
-      "description": "Maís- og osta kroketter bornar fram með.",
+      "description": "Maís- og osta kroketter bornar fram með ferskum kóríander.",
       "price": 4990,
       "category": "adalrettir",
       "vegetarian": false,
@@ -63,7 +63,7 @@
       "description": "Steik og franskar. Vel meyrnuð nautasteik, hvítlauks- ogkryddsmjör, diner-béarnaise og handskornar franskar.",
       "price": 4290,
       "category": "adalrettir",
-      "vegetarian": true,
+      "vegetarian": false,
       "allergens": ["glúten", "mjólk", "hnetur"]
     },
     {
@@ -90,7 +90,7 @@
       "description": "Sætkartöflu- og svartbaunaborgari með avakadó , tómatsultu, ristuðum lauk og vegna hvítlaukssósu í brioche-brauði.",
       "price": 3190,
       "category": "adalrettir",
-      "vegetarian": false,
+      "vegetarian": true,
       "allergens": ["glúten", "mjólk"]
     },
     {
@@ -99,7 +99,7 @@
       "description": "Mac and cheese í potti, makkarónur í ríkulegri þriggja osta sósu.",
       "price": 1590,
       "category": "adalrettir",
-      "vegetarian": true,
+      "vegetarian": false,
       "allergens": ["egg"]
     },
 
@@ -108,16 +108,16 @@
       "name": "High block (Sterkt)",
       "description": "Djúpsteiktar jalapeno- og cheedar kúlur með habanero-hunangi.",
       "price": 1490,
-      "category": "Sterkir rettir",
-      "vegetarian": true,
+      "category": "sterkir rettir",
+      "vegetarian": false,
       "allergens": []
     },
     {
       "id": 12,
       "name": "Elbowing (Mjög Sterkt)",
       "description": "Ghost pepper kjúklingavængir bornir fram með súrmjólkurdýfu.",
-      "price": 1890,
-      "category": "Sterkir rettir",
+      "price": 2458,
+      "category": "sterkir rettir",
       "vegetarian": true,
       "allergens": []
     },
@@ -125,9 +125,9 @@
       "id": 13,
       "name": "Red card (Öfgasterkt/Áskorun)",
       "description": "Eldsterkt Nashville hot kjúklingabringa á súrdegisbrauði með súrum gúrkum og hunangsgljáa.",
-      "price": 1890,
-      "category": "Sterkir rettir",
-      "vegetarian": true,
+      "price": 4434,
+      "category": "sterkir rettir",
+      "vegetarian": false,
       "allergens": []
     },
 
@@ -135,27 +135,27 @@
       "id": 14,
       "name": "Victory lap",
       "description": "Volg eplabaka borin fram með heimalögðum vanilluís og saltkaramellusósu.",
-      "price": 1890,
+      "price": 3129,
       "category": "eftirrettir",
-      "vegetarian": true,
+      "vegetarian": false,
       "allergens": []
     },
     {
       "id": 15,
       "name": "Halftime",
       "description": "Súkkulaði-brownie sundae- heit brownie, vanilluís, þeyttur rjómi, ristaðar pekanhentur og kirsuber.",
-      "price": 1890,
+      "price": 2349,
       "category": "eftirrettir",
-      "vegetarian": true,
+      "vegetarian": false,
       "allergens": []
     },
     {
       "id": 16,
       "name": "Timeout",
       "description": "Amerískar pönnukökur mep þeyttum mascarpone-rjóma, ferskum berjum og alvöru hlýnsírópi.",
-      "price": 1890,
+      "price": 2486,
       "category": "eftirrettir",
-      "vegetarian": true,
+      "vegetarian": false,
       "allergens": []
     },
 
@@ -163,7 +163,7 @@
       "id": 17,
       "name": "Skating out of bounds",
       "description": "Sætkartöflufranskar með chipotle-majónesi.",
-      "price": 1890,
+      "price": 2532,
       "category": "medlaeti",
       "vegetarian": true,
       "allergens": []
@@ -172,7 +172,7 @@
       "id": 18,
       "name": "Back block",
       "description": "Djúpsteiktir laukhringir.",
-      "price": 1890,
+      "price": 1005,
       "category": "medlaeti",
       "vegetarian": true,
       "allergens": []
@@ -181,9 +181,9 @@
       "id": 19,
       "name": "5 seconds (Dýfur)",
       "description": "Bláostadýfa, béarnaise, chipotle-majónes, súrmjólkurdýfa, graslaukadýfa.",
-      "price": 1890,
+      "price": 100,
       "category": "medlaeti",
-      "vegetarian": true,
+      "vegetarian": false,
       "allergens": []
     },
 
@@ -191,118 +191,118 @@
       "id": 20,
       "name": "Fresh meat",
       "description": "Mjólkurhristingar (karamellu, Súkkulaði, Jarðaberja og Oreo).",
-      "price": 1890,
-      "category": "Drykkir",
-      "vegetarian": true,
+      "price": 3379,
+      "category": "drykkir",
+      "vegetarian": false,
       "allergens": []
     },
     {
       "id": 21,
       "name": "No contact",
       "description": "Gos (Pepsi max, Coca cola, 7up, Appelsín og Bon aqua)",
-      "price": 1890,
-      "category": "Drykkir",
-      "vegetarian": true,
+      "price": 1807,
+      "category": "drykkir",
+      "vegetarian": false,
       "allergens": []
     },
 
     {
       "id": 22,
       "name": "Razzel-Dazzel",
-      "description": ".",
-      "price": 1890,
-      "category": "Kokteilar",
-      "vegetarian": true,
+      "description": "Gin, Ghamboard(Hindberjalíkjör), Ferskur sítrónusafi, Sykursíróp og Prosecco.",
+      "price": 3883,
+      "category": "kokteilar",
+      "vegetarian": false,
       "allergens": []
     },
     {
       "id": 23,
       "name": "Mangolicious",
-      "description": ".",
-      "price": 1890,
-      "category": "Kokteilar",
-      "vegetarian": true,
+      "description": "Tequila blanco, Triple sec(appelsínulíkjör), Mangómauk, Ferskur límónusafi og Agave-síróp.",
+      "price": 4460,
+      "category": "kokteilar",
+      "vegetarian": false,
       "allergens": []
     },
     {
       "id": 24,
       "name": "Rainbow smash",
-      "description": ".",
-      "price": 1890,
-      "category": "Kokteilar",
-      "vegetarian": true,
+      "description": "Gin, Ferskur sítrónusafi, sykursíróp, Fersk basilíkblöð, Fersk jarðaber og Blue carcao.",
+      "price": 1542,
+      "category": "kokteilar",
+      "vegetarian": false,
       "allergens": []
     },
     {
       "id": 25,
       "name": "Pineapple express",
-      "description": "",
-      "price": 1890,
-      "category": "Kokteilar",
-      "vegetarian": true,
+      "description": "Spiced rum, Galliano, Ferskur ananas og Engifer- og hunangssíróp.",
+      "price": 2314,
+      "category": "kokteilar",
+      "vegetarian": false,
       "allergens": []
     },
     {
       "id": 26,
       "name": "The Grim ripper",
       "description": "Tópas, absinth og sitrónusafi.",
-      "price": 1890,
-      "category": "Kokteilar",
-      "vegetarian": true,
+      "price": 4432,
+      "category": "kokteilar",
+      "vegetarian": false,
       "allergens": []
     },
     {
       "id": 27,
       "name": "On the Line (Bjór á krana",
       "description": "Stella Artios, Heineken, Viking lite, Blue moon.",
-      "price": 1890,
-      "category": "Afengir drykkir",
-      "vegetarian": true,
+      "price": 1158,
+      "category": "afengir drykkir",
+      "vegetarian": false,
       "allergens": []
     },
     {
       "id": 28,
       "name": "Benchwarmers(Bjór í gleri)",
       "description": "Stella Artios, Heineken, Viking lite, Corona extra.",
-      "price": 1890,
-      "category": "Afengir drykkir",
-      "vegetarian": true,
+      "price": 1505,
+      "category": "afengir drykkir",
+      "vegetarian": false,
       "allergens": []
     },
     {
       "id": 29,
       "name": "Green lantern",
       "description": "Tequila & Sour apple líkjör.",
-      "price": 1890,
-      "category": "Skot",
-      "vegetarian": true,
+      "price": 869,
+      "category": "skot",
+      "vegetarian": false,
       "allergens": []
     },
     {
       "id": 30,
       "name": "Purple-Nurple",
       "description": "Vodka & Cranberry safi.",
-      "price": 1890,
-      "category": "Skot",
-      "vegetarian": true,
+      "price": 628,
+      "category": "skot",
+      "vegetarian": false,
       "allergens": []
     },
     {
       "id": 31,
       "name": "Mini Grim",
       "description": "Absinthe.",
-      "price": 1890,
-      "category": "Skot",
-      "vegetarian": true,
+      "price": 670,
+      "category": "skot",
+      "vegetarian": false,
       "allergens": []
     },
     {
       "id": 32,
       "name": "Electric Smurf",
       "description": "Vodka Blue carcao & ferskur lime safi.",
-      "price": 1890,
-      "category": "Skot",
-      "vegetarian": true,
+      "price": 654,
+      "category": "skot",
+      "vegetarian": false,
       "allergens": []
     }
   ]
