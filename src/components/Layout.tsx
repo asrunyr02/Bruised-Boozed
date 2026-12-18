@@ -14,7 +14,10 @@ export function Layout() {
                 </NavLink>
               </li>
               <li>
-                <NavLink to="/sagan-okkar">Sagan okkar</NavLink>
+                <NavLink to="sagan-okkar/">Sagan okkar</NavLink>
+              </li>
+              <li>
+                <NavLink to="teymi/">TheCrew</NavLink>
               </li>
             </ul>
           </nav>
