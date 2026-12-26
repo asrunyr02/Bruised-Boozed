@@ -27,8 +27,47 @@ main {
   padding-bottom: 3rem;
 }
 
+.header .logo {
+  padding: 8px 0 0 0;
+  width: 160px;
+  float: left;
+  position: absolute;
+  z-index: 10000;
+}
+
 footer {
   padding: 1.5rem 1rem;
   text-align: center;
   border-top: 1px solid;
+}
+
+.logo_mobile img {
+  width: 120px;
+  height: auto;
+}
+
+img {
+  overflow-clip-margin: content-box;
+  overflow: clip;
+  vertical-align: middle;
+  height: auto;
+  max-width: 100px;
+  border: 0;
+}
+
+.burger {
+  position: absolute;
+  float: left;
+  padding: 10px;
+  top: 4px;
+  left: 10px;
+}
+
+ul {
+  margin: 0;
+  padding: 0;
+  list-style-type: disc;
+  margin-block-start: 1em;
+  margin-block-end: 1em;
+  padding-inline-start: 40px;
 }
